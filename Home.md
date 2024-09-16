@@ -250,7 +250,7 @@ Angle bracket | Kulmasulku | `<>` `<` ja `SHIFT` + `<`
 
 ## Ala- ja yläindeksit
 Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>` avulla. Alaindeksi (subscritp) taas tehdään ´<sub> indeksi 
-</sub>´ merkinnällä. 
+</sub>` merkinnällä. 
 
 Esimerkiksi neliömetri m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
 
