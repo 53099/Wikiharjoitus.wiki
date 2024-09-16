@@ -249,8 +249,7 @@ Angle bracket | Kulmasulku | `<>` `<` ja `SHIFT` + `<`
 > ⚠️: Githubin markdown ei tue ylä ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään **html**-tageja niiden tekemiseen. 
 
 ## Ala- ja yläindeksit
-Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>` avulla. Alaindeksi (subscritp) taas tehdään `<sub> indeksi `
-`</sub>` merkinnällä. 
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup> indeksi </sup>` avulla. Alaindeksi (subscritp) taas tehdään `<sub> indeksi </sub>` merkinnällä. 
 
 Esimerkiksi neliömetri m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
 
