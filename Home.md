@@ -241,8 +241,8 @@ Back slash | Kenoviiva | `\`-merkki
 
 | Englanti | Suomi | Symboli ja näppäinkomento |
 |---|---|---|
-Square bracket | Hakasulku | [], `paina Alt gr ja numero 8 ja 9`
-Round bracket | Kaarisulku | (), `paina SHIFT ja numero 8 ja 9`
-Curly bracket | Aaltosulku | {}, `paina Alt gr ja numero 7 ja 0`
+Square bracket | Hakasulku | `[]` `ALT GR` + `8` ja `ALT GR` + `9`
+Round bracket | Kaarisulku | `()` `VAIHTO` + `8` ja `VAIHTO` + `9`
+Curly bracket | Aaltosulku | `{} ` `ALT GR` + `7` ja `ALT GR` + `0`
 
 
