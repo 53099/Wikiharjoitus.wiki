@@ -244,5 +244,5 @@ Back slash | Kenoviiva | `\`-merkki
 Square bracket | Hakasulku | `[]` `ALT GR` + `8` ja `ALT GR` + `9`
 Round bracket | Kaarisulku | `()` `VAIHTO` + `8` ja `VAIHTO` + `9`
 Curly bracket | Aaltosulku | `{} ` `ALT GR` + `7` ja `ALT GR` + `0`
-
+Angle bracket | Kulmasulku | `<>` `<` ja `SHIFT` + `<`
 
