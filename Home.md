@@ -237,9 +237,12 @@ Slash | Kauttaviiva | `/`-merkki
 Back slash | Kenoviiva | `\`-merkki
 
 
+## Erilaiset sulkeet:
+
 | Englanti | Suomi | Symboli | näppäinkomento |
-Square bracket | Hakasulku | [] | paina Alt gr ja numero 8 ja 9
-Round bracket | Kaarisulku | () | paina SHIFT ja numero 8 ja 9
-Curly bracket | Aaltosulku | {} | paina Alt gr ja numero 7 ja 0
+|---|---|---|---|
+Square bracket | Hakasulku | [], `paina Alt gr ja numero 8 ja 9`
+Round bracket | Kaarisulku | (), `paina SHIFT ja numero 8 ja 9`
+Curly bracket | Aaltosulku | {}, `paina Alt gr ja numero 7 ja 0`
 
 
