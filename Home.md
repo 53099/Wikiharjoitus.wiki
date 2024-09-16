@@ -218,3 +218,21 @@ input.on_button_pressed(Button.B, on_button_pressed_b)
 basic.show_icon(IconNames.YES)
 
 ```
+
+## Taulukot
+Taulukot luodaan pystyviivoilla `|` ja tavuviivojen `-` avulla. Seuraavassa esimerkissä on kolmen sarakkeen taulukko:
+
+| Englanti | Suomi | Käyttötarkoitus |
+|---|---|---|
+Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
+Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta
+Delete | Korjausnäppäin | Poistaa kirjaimen kursorin oikealta puolelta
+Space(bar) | Välilyönti | Tyhä väli tai pelkkä aksenttimerkki
+Tabulator (tab) | Sarkausnäppäin (sarkain) | Tyhjä, esim 4 väliä.
+Tilde | Tilde, nasaali, liudentuma | `~`-merkki
+Upper mark | Hattu | `^`-merkki
+Back tick | Accent grav | `-merkki Markdown: koodin alku ja loppu
+Tick | Accent equ |`´`-merkki
+Slash | Kauttaviiva | `/`-merkki
+Back slash | Kenoviiva | `\`-merkki
+
